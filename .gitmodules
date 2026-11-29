@@ -22,3 +22,7 @@
 [submodule "src/vol14"]
 	path = src/vol14
 	url = https://github.com/TimothyKish/vol14.git
+[submodule "src/vol15"]
+	path = src/vol15
+	url = https://github.com/TimothyKish/vol15.git
+	branch = main
