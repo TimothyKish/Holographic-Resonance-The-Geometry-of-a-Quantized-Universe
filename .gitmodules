@@ -26,3 +26,6 @@
 	path = src/vol15
 	url = https://github.com/TimothyKish/vol15.git
 	branch = main
+[submodule "src/vol16"]
+	path = src/vol16
+	url = https://github.com/TimothyKish/vol16.git
