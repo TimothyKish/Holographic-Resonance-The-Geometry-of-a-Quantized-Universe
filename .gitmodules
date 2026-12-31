@@ -32,3 +32,6 @@
 [submodule "src/vol17"]
 	path = src/vol17
 	url = https://github.com/TimothyKish/vol17.git
+[submodule "src/vol18"]
+	path = src/vol18
+	url = https://github.com/TimothyKish/vol18.git
